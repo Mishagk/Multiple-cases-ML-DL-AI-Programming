@@ -1,3 +1,8 @@
+#### **To see this repository visualization overview go to**: 
+https://mishagk.github.io/Multiple-cases-ML-DL-AI-Programming/
+
+----
+
 This repository contains a series of notebooks (jupyter notebook) with consolidated code from various materials that allow you to learn and apply libraries, techniques, methods, and models of Machine & Deep Learning. This repository does NOT have a profit-making purpose. Its purpose is open learning in order to help and promote the development of data-based applications and solutions through the examples within the exposed code.
 
 Everything in this repository has the main goal of developing code for self-learning and explore ideas into how to use and apply different libraries, techniques and new ideas. Nothing was done for industrial applications or selling code. 
